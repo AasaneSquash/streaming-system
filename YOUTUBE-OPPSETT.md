@@ -56,7 +56,7 @@ Før første kamp:
 
 Det kan være en kort forsinkelse før forhåndsvisningen vises. Ikke vurder strømmen som mislykket utelukkende fordi bildet ikke kommer umiddelbart.
 
-Se [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for full kampdagsrutine.
+YouTube-oppsettet er nå ferdig. Se [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for full kampdagsrutine.
 
 ## 5. Feilsøking
 
