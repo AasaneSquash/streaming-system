@@ -1,6 +1,6 @@
 # YouTube Live – kanal og OBS-tilkobling
 
-Denne guiden beskriver hvordan strømme-PC-en kobles til Åsane Squash sin YouTube-kanal. Du trenger en Google-konto med riktige rettigheter til kanalen.
+Her beskrives hvordan strømme-PC-en kobles til brukerens ønskede YouTube-kanal. Du trenger en Google-konto med riktige rettigheter til kanalen.
 
 YouTube Studio: https://studio.youtube.com/  
 YouTubes veiledning for direktesending: https://support.google.com/youtube/answer/2474026
