@@ -56,30 +56,9 @@ Før første kamp:
 
 Det kan være en kort forsinkelse før forhåndsvisningen vises. Ikke vurder strømmen som mislykket utelukkende fordi bildet ikke kommer umiddelbart.
 
-## 5. Rutine på kampdag
-
-1. Opprett eller åpne riktig sending i YouTube Studio.
-2. Kontroller tittel, bane og synlighet.
-3. Åpne OBS via RustDesk.
-4. Kontroller kamera, mikrofon og scoreboard.
-5. Start strømmen i OBS.
-6. Bekreft i YouTube Studio at strømmen mottas og at sendingen er live.
-7. Følg [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for resten av kampdagsrutinen.
-
-Ikke trykk **Start Recording** i OBS. Dette systemet skal ikke lagre lokale opptak.
-
-## 6. Avslutte sendingen
-
-Følg klubbens etablerte rutine:
-
-1. Koble til strømme-PC-en via RustDesk.
-2. Klikk **Stop Streaming** i OBS.
-3. Gå til YouTube Studio og avslutt sendingen hvis Studio viser at det kreves.
-4. Kontroller at sendingen faktisk er avsluttet.
-
 Se [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for full kampdagsrutine.
 
-## 7. Feilsøking
+## 5. Feilsøking
 
 ### OBS kobler ikke til YouTube
 
@@ -103,7 +82,7 @@ Se [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for full kampdagsrutine.
 - Reduser FPS eller bitrate ved behov.
 - Følg YouTubes gjeldende anbefalinger for valgt oppløsning og bildefrekvens.
 
-## 8. Sikkerhet og tilgang
+## 6. Sikkerhet og tilgang
 
 - Bruk tofaktorautentisering på Google-kontoen.
 - Gi bare nødvendige kanalrettigheter til de som administrerer sendingene.
