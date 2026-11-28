@@ -1,6 +1,6 @@
 # PC-oppsett – Windows og HP Mini-PC
 
-Dette dokumentet beskriver klargjøring av HP Mini-PC-en før Tailscale, RustDesk og OBS settes opp. Menyer og tilgjengelige valg varierer med HP-modell, BIOS-versjon og Windows-versjon.
+Dette dokumentet beskriver klargjøring av HP Mini-PC-en før Tailscale, RustDesk og OBS settes opp. Menyer og tilgjengelige valg varierer med HP-modell, BIOS-versjon og Windows-versjon. Seksjon 3, angående BIOS innstillinger er behovsrettet og kan hoppes over.
 
 ## 1. Førstegangsoppsett
 
@@ -8,10 +8,6 @@ Dette dokumentet beskriver klargjøring av HP Mini-PC-en før Tailscale, RustDes
 2. Fullfør Windows-oppsettet.
 3. Opprett en egen Windows-brukerkonto for strømmeriggen.
 4. Koble til Ethernet hvis tilgjengelig.
-5. Kontroller at dato, klokkeslett og tidssone er riktige.
-6. Kontroller at Windows er aktivert.
-
-Bruk en egen konto til strømmeriggen. Unngå å lagre personlige dokumenter eller bruke kontoen til vanlig privat arbeid.
 
 ## 2. Windows Update og drivere
 
@@ -23,7 +19,7 @@ Bruk en egen konto til strømmeriggen. Unngå å lagre personlige dokumenter ell
 
 Oppdater BIOS bare når det er nødvendig og følg HPs instruksjoner nøye. Sørg for stabil strøm under en BIOS-oppdatering.
 
-## 3. BIOS – oppstart etter strømbrudd
+## 3. BIOS – oppstart etter strømbrudd (ved behov)
 
 Målet er at PC-en skal starte av seg selv når strømmen kommer tilbake etter et strømbrudd.
 
@@ -37,7 +33,7 @@ Navn og plassering varierer mellom modeller. Hvis valget ikke finnes, sjekk doku
 
 ## 4. Strøm og hvilemodus
 
-Åpne Windows' strøminnstillinger. I Windows 11 ligger disse vanligvis under **Innstillinger → System → Strøm og batteri**; på andre versjoner kan menyen hete **Strøm og hvilemodus**.
+Åpne Windows' strøminnstillinger. I Windows 11 ligger disse vanligvis under **Innstillinger → System → Strøm og batteri**; på andre versjoner kan menyen hete **Strøm og hvilemodus** eller lignende.
 
 - Sett hvilemodus til **Aldri** når PC-en er koblet til strøm, dersom dette er ønsket driftsmåte.
 - Kontroller innstillingene for skjermavslåing. Når PC-en brukes uten fysisk skjerm, er HDMI-dummypluggen fortsatt tilkoblet.
@@ -48,13 +44,13 @@ Navn og plassering varierer mellom modeller. Hvis valget ikke finnes, sjekk doku
 - Bruk Ethernet når det er mulig.
 - Kontroller at PC-en får tilgang til internett.
 - Unngå å endre brannmur eller åpne porter på ruteren uten et konkret behov.
-- Tailscale brukes senere for privat tilgang mellom godkjente enheter.
+- Tailscale brukes senere for privat tilkobling mellom godkjente enheter.
 
 ## 6. HDMI-dummyplugg og oppløsning
 
 HDMI-dummypluggen simulerer en tilkoblet skjerm. Den skal stå i PC-en når riggen brukes uten fysisk skjerm.
 
-1. Koble dummypluggen til en passende HDMI-utgang, eventuelt via en kompatibel adapter.
+1. Koble dummypluggen til en passende HDMI-utgang.
 2. Åpne **Innstillinger → System → Skjerm**.
 3. Velg den emulerte skjermen.
 4. Velg `1920 × 1080` og `60 Hz` hvis disse valgene er tilgjengelige.
@@ -62,9 +58,9 @@ HDMI-dummypluggen simulerer en tilkoblet skjerm. Den skal stå i PC-en når rigg
 
 Hvis Windows ikke viser 1920 × 1080 eller skrivebordet blir svart, kontroller dummypluggen, adapteren, grafikkdriveren og hvilken skjermutgang som brukes.
 
-## 7. Automatisk Windows-innlogging – vurder sikkerheten
+## 7. Automatisk Windows-innlogging (ved behov)
 
-Automatisk innlogging kan gjøre at skrivebordet og programmer som starter ved brukerinnlogging, er tilgjengelige etter en omstart. Det betyr også at en person med fysisk tilgang kan få tilgang til en åpen brukerøkt.
+**Vurder sikkerheten**: Automatisk innlogging kan gjøre at skrivebordet og programmer som starter ved brukerinnlogging, er tilgjengelige etter en omstart. 
 
 Før automatisk innlogging eventuelt aktiveres:
 
@@ -78,13 +74,13 @@ Microsoft Sysinternals Autologon er dokumentert her: https://learn.microsoft.com
 
 Ikke aktiver automatisk innlogging uten at klubbens ansvarlige har vurdert risikoen. `netplwiz` og tilgjengelige innloggingsvalg kan variere mellom Windows-versjoner og konfigurasjoner.
 
-## 8. Kontroller før du går videre
+## 7. Kontroller før du går videre
 
 - [ ] Windows er oppdatert og aktivert.
 - [ ] Nettverk/internett fungerer.
 - [ ] PC-en går ikke automatisk i hvilemodus.
-- [ ] BIOS er kontrollert for oppstart etter strømbrudd.
+- [ ] BIOS er kontrollert for oppstart etter strømbrudd (hvis utført)
 - [ ] Dummypluggen er tilkoblet og gir ønsket oppløsning.
 - [ ] Du har notert HP-modell og prosessor for senere feilsøking.
 
-Fortsett med [FJERNSTYRING.md](./FJERNSTYRING.md).
+Fortsett til [Fjernstyringsoppsett](./FJERNSTYRING.md).
