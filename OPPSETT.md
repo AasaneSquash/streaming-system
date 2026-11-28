@@ -46,7 +46,7 @@ graph LR
     subgraph Squashbane
         K[Kamera]
         M[Mikrofon]
-        S[Strøm med overgang]
+        S[Strøm]
     end
 
     subgraph Strømme-PC
