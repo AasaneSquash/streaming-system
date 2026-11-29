@@ -2,7 +2,7 @@
 
 Denne guiden tar deg fra en ny eller klargjort HP Mini-PC til en strømmerigg som kan administreres eksternt og sende squashkamper til YouTube Live.
 
-Guiden gjelder Windows-PC-en som kjører OBS Studio, Tailscale og RustDesk. Følg trinnene i rekkefølge. De detaljerte innstillingene står i de tilhørende dokumentene under `docs/`.
+Guiden gjelder Windows-PC-en som kjører OBS Studio, Tailscale og RustDesk. Følg trinnene i rekkefølge. De detaljerte innstillingene står i de tilhørende dokumentene under `Dokumentasjon` nedenfor.
 
 ## Dokumentasjon
 
@@ -10,8 +10,8 @@ Guiden gjelder Windows-PC-en som kjører OBS Studio, Tailscale og RustDesk. Føl
 - [Fjernstyring: Tailscale og RustDesk](./FJERNSTYRING.md)
 - [OBS Studio-oppsett](./OBS-OPPSETT.md)
 - [YouTube-oppsett](./YOUTUBE-OPPSETT.md)
-- [Teknisk oppsett og arkitektur](../OPPSETT.md)
-- [Brukerveiledning for kampdag](../BRUKERVEILEDNING.md)
+- [Teknisk oppsett og arkitektur](./OPPSETT.md)
+- [Brukerveiledning for kampdag](./BRUKERVEILEDNING.md)
 
 ## Før du begynner
 
@@ -33,18 +33,18 @@ Ikke legg passord, YouTube-strømmenøkler, gjenopprettingskoder eller andre hem
 
 ### 1. Klargjør Windows og HP-PC-en
 
-Følg [PC-OPPSETT.md](./PC-OPPSETT.md).
+Gå til [PC-oppsett](./PC-OPPSETT.md).
 
 - [ ] Windows er installert, aktivert og oppdatert.
 - [ ] HP-drivere og relevante fastvareoppdateringer er kontrollert.
 - [ ] PC-en er koblet til nettverket.
-- [ ] BIOS er kontrollert for oppstart etter strømbrudd.
+- [ ] BIOS er kontrollert for oppstart etter strømbrudd (*ved behov*).
 - [ ] Hvilemodus er konfigurert for drift uten tilsyn.
 - [ ] HDMI-dummypluggen gir et stabilt skrivebord.
 
 ### 2. Installer fjernstyring
 
-Følg [FJERNSTYRING.md](./FJERNSTYRING.md).
+Gå til [Fjernstyring: Tailscale og RustDesk](./FJERNSTYRING.md).
 
 - [ ] Tailscale er installert på strømme-PC-en.
 - [ ] Strømme-PC-en og kontroll-PC-en er på samme godkjente Tailnet.
@@ -56,7 +56,7 @@ Følg [FJERNSTYRING.md](./FJERNSTYRING.md).
 
 ### 3. Installer og konfigurer OBS
 
-Følg [OBS-OPPSETT.md](./OBS-OPPSETT.md).
+Gå til [OBS Studio-oppsett](./OBS-OPPSETT.md).
 
 - [ ] OBS Studio er installert.
 - [ ] Oppløsning, FPS, encoder og bitrate er satt.
@@ -67,7 +67,7 @@ Følg [OBS-OPPSETT.md](./OBS-OPPSETT.md).
 
 ### 4. Konfigurer YouTube Live
 
-Følg [YOUTUBE-OPPSETT.md](./YOUTUBE-OPPSETT.md).
+Gå til [YouTube-oppsett](./YOUTUBE-OPPSETT.md).
 
 - [ ] Brukeren har nødvendig tilgang til klubbens YouTube-kanal.
 - [ ] Direktesending er aktivert på kanalen.
