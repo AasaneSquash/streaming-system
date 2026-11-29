@@ -87,6 +87,8 @@ OBS kan legges i Windows' oppstartsmappe hvis det er ønskelig. Dette starter OB
 
 ## Sluttest før riggen settes i hallen
 
+Se også [Brukerveiledningen](./BRUKERVEILEDNING.md) for rutinen på kampdag.
+
 1. Start PC-en på nytt mens skjerm og nettverk er tilkoblet.
 2. Kontroller at Tailscale og RustDesk fungerer.
 3. Koble fra den fysiske skjermen, men la HDMI-dummypluggen stå i.
@@ -98,12 +100,4 @@ OBS kan legges i Windows' oppstartsmappe hvis det er ønskelig. Dette starter OB
 
 Ikke trekk ut strømmen som en normal avslutningsmetode. Test av strømbrudd bør gjøres uten aktiv sending og etter at arbeidet er lagret.
 
-## Vedlikehold
 
-- Installer sikkerhetsoppdateringer kontrollert og test etter omstart.
-- Kontroller jevnlig at fjernstyring fortsatt fungerer.
-- Oppbevar passord og strømmenøkler i klubbens godkjente passordløsning, ikke i repoet.
-- Eksporter OBS-profil og scenekolleksjon etter endringer.
-- Oppdater dokumentasjonen når innstillinger eller utstyr endres.
-
-Se også [BRUKERVEILEDNING.md](../BRUKERVEILEDNING.md) for rutinen på kampdag.
