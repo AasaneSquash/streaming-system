@@ -27,8 +27,6 @@ Ha dette tilgjengelig:
 - Tilgang til YouTube-kanalen og YouTube Studio
 - Tilgang til RankedIn-oppsettet som brukes av scoreboard-overlayet
 
-Ikke legg passord, YouTube-strømmenøkler, gjenopprettingskoder eller andre hemmeligheter i dette GitHub-repoet.
-
 ## Installasjonsrekkefølge
 
 ### 1. Klargjør Windows og HP-PC-en
